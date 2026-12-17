@@ -154,6 +154,12 @@ Dry runs on 2026-12-16 showed this movement:
     left as the Don approved it, because only the Don can change it.
   - Effect on the change: none. R4 routing holds with more margin, not less.
   - KEEP: lockfile-only; no ignore entries.
+- **2026-12-17, Don instruction: the agent merges this pull request.**
+  - Trigger: the Don answered "yes, merge prs yourself via gh"
+    (`docs/governance/decisions/2026-12-17-don-merge-instruction.md`).
+  - It overrides the Never item "Merge this pull request as the agent. The Don
+    merges it." The frozen text is left as approved.
+  - Amended: the merge path in the verification record.
 
 ## Verification
 
@@ -366,7 +372,8 @@ workspace's 1.92:
   keeps them separately revertable, and GitHub then closes #56 as merged.
 - PR #56 must not be merged on its own: its 2026-11-04 checks are still
   green, but its lockfile now fails `cargo audit`.
-- The Don merges this pull request.
+- The agent merges this pull request, on the Don's instruction of
+  2026-12-17.
 
 **Open at the time of writing:**
 - The third acceptance criterion: the seven CI jobs on the pull request.
@@ -396,24 +403,24 @@ workspace's 1.92:
   [`spec-serde-json-rustsec-2026-0650.md:137`](spec-serde-json-rustsec-2026-0650.md#L137)
 
 - Each advisory with its trigger and why it is not reachable here.
-  [`spec-serde-json-rustsec-2026-0650.md:239`](spec-serde-json-rustsec-2026-0650.md#L239)
+  [`spec-serde-json-rustsec-2026-0650.md:245`](spec-serde-json-rustsec-2026-0650.md#L245)
 
-- How this lands: on top of PR #56, merged by the Don.
-  [`spec-serde-json-rustsec-2026-0650.md:362`](spec-serde-json-rustsec-2026-0650.md#L362)
+- How this lands: on top of PR #56, merged by the agent on the Don's instruction.
+  [`spec-serde-json-rustsec-2026-0650.md:368`](spec-serde-json-rustsec-2026-0650.md#L368)
 
 **Governance this merge ratifies**
 
 - Agent merge rights and their conditions; the widest decision here.
-  [`2026-12-16-don-decisions-multi-agent.md:33`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L33)
+  [`2026-12-16-don-decisions-multi-agent.md:37`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L37)
 
 - Which pull requests stay with the Don, and the limit of that convention.
-  [`2026-12-16-don-decisions-multi-agent.md:66`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L66)
+  [`2026-12-16-don-decisions-multi-agent.md:70`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L70)
 
 - The S2 key: accepted as unconfirmed, replacing the 2026-11-04 follow-up.
-  [`2026-12-16-don-decisions-multi-agent.md:113`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L113)
+  [`2026-12-16-don-decisions-multi-agent.md:117`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L117)
 
 - The approval itself, with a hash that Git can reproduce.
-  [`2026-12-16-don-decisions-multi-agent.md:135`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L135)
+  [`2026-12-16-don-decisions-multi-agent.md:139`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L139)
 
 - The index record that cites it.
   [`index.yaml:245`](../index.yaml#L245)

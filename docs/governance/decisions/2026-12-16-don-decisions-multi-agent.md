@@ -17,6 +17,10 @@ part of the public mdBook. It contains no key material.
 **Merging the pull request that carries this record ratifies all eight
 operating-model decisions below, not only the lockfile fix.**
 
+Superseded in part on 2026-12-17: the Don instructed the agent to merge pull
+requests itself. See `2026-12-17-don-merge-instruction.md`, which replaces the
+merge convention in decision 4.
+
 ## Operating-model decisions
 
 Quoted text is the Don's selection or statement. Everything marked
