@@ -232,6 +232,32 @@
       "supersession_authorizer": null,
       "supersession_evidence": null,
       "title": "November 2026 dependency refresh: RUSTSEC-2026-0382 and four Dependabot bumps, lockfile-only"
+    },
+    {
+      "approval_evidence": "docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md",
+      "approved_at": "2026-12-16T23:52:14Z",
+      "approver": "repository-don-001",
+      "archive_authorizer": null,
+      "archive_evidence": null,
+      "archived_at": null,
+      "artifact_type": "plan",
+      "classification": "repository-visible",
+      "id": "spec-serde-json-rustsec-2026-0650",
+      "independence_exception_approved_at": "2026-12-16T23:52:14Z",
+      "independence_exception_approver": "repository-don-001",
+      "independence_exception_evidence": "docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md",
+      "independence_exception_rationale": "The repository Don owns this artifact, is the only registered human authority, and explicitly approved the December RustSec remediation spec at bmad-build CHECKPOINT 1 as recorded in the 2026-12-16 decision record.",
+      "owner": "repository-don-001",
+      "parent": null,
+      "path": "_bmad-output/implementation-artifacts/spec-serde-json-rustsec-2026-0650.md",
+      "scope": "repository/dependencies/serde-json-rustsec-2026-0650",
+      "status": "approved",
+      "superseded_at": null,
+      "superseded_by": null,
+      "supersedes": null,
+      "supersession_authorizer": null,
+      "supersession_evidence": null,
+      "title": "December 2026 RustSec remediation: serde_json, url and quinn-udp, lockfile-only"
     }
   ],
   "authority_registry": "_bmad-output/authorities.yaml",
@@ -248,7 +274,7 @@
     ],
     "maximum_effective_records_per_key": 1
   },
-  "index_revision": 13,
+  "index_revision": 14,
   "lifecycle_rules": {
     "approved_null_fields": [
       "superseded_by",
