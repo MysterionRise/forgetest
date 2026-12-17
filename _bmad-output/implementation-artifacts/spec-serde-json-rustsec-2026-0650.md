@@ -145,6 +145,9 @@ Dry runs on 2026-12-16 showed this movement:
     `cargo tree --locked --workspace --all-features -e features -i serde_json --target all`
     shows only `default` and `std`. A probe with the advisory's payload parsed
     as a plain object on 1.0.154 and on 1.0.157.
+  - `url` has two dependents in the lockfile, `reqwest` 0.12.28 and `wiremock`
+    0.6.5. A source search on 2026-12-17 found no call to `Url::origin` or
+    `quirks::origin` in either.
   - So none of the five advisories is reachable in the compiled workspace. The
     frozen Routing paragraph says one is.
   - Amended: the Code Map and the verification record. The frozen paragraph is
@@ -240,7 +243,7 @@ list changed.
 | RUSTSEC-2026-0650 | `serde_json` | Denial of service | A crafted key makes `Value` parsing re-parse a nested string outside the depth limit | No: the path needs the `raw_value` feature, which is off |
 | RUSTSEC-2026-0649 | `serde_json` | Validation bypass | Deserializing `RawValue` from a `Map` | No: no `RawValue` use, and the feature is off |
 | RUSTSEC-2026-0659 | `serde_json` | Undefined behaviour | JSON text deserialized into a map with `bool` keys | No: no such map in workspace source |
-| RUSTSEC-2026-0592 (GHSA-hrj5-67jp-wqp9) | `url` | Denial of service | `Url::origin()` on deeply nested `blob:` URLs | Not from workspace source. Use inside `reqwest` was not analysed; provider endpoints are trusted configuration |
+| RUSTSEC-2026-0592 (GHSA-hrj5-67jp-wqp9) | `url` | Denial of service | `Url::origin()` on deeply nested `blob:` URLs | No: neither dependent of `url` (`reqwest` 0.12.28, `wiremock` 0.6.5) calls it, and no workspace source does |
 | RUSTSEC-2026-0538 (GHSA-6pp4-4cxf-xf88) | `quinn-udp` | Denial of service | An oversized datagram on Apple and some BSD targets | No: not compiled |
 
 **Upstream changes in the four bumps** (release notes read 2026-12-17):
@@ -393,10 +396,10 @@ workspace's 1.92:
   [`spec-serde-json-rustsec-2026-0650.md:137`](spec-serde-json-rustsec-2026-0650.md#L137)
 
 - Each advisory with its trigger and why it is not reachable here.
-  [`spec-serde-json-rustsec-2026-0650.md:236`](spec-serde-json-rustsec-2026-0650.md#L236)
+  [`spec-serde-json-rustsec-2026-0650.md:239`](spec-serde-json-rustsec-2026-0650.md#L239)
 
 - How this lands: on top of PR #56, merged by the Don.
-  [`spec-serde-json-rustsec-2026-0650.md:359`](spec-serde-json-rustsec-2026-0650.md#L359)
+  [`spec-serde-json-rustsec-2026-0650.md:362`](spec-serde-json-rustsec-2026-0650.md#L362)
 
 **Governance this merge ratifies**
 
@@ -404,13 +407,13 @@ workspace's 1.92:
   [`2026-12-16-don-decisions-multi-agent.md:33`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L33)
 
 - Which pull requests stay with the Don, and the limit of that convention.
-  [`2026-12-16-don-decisions-multi-agent.md:64`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L64)
+  [`2026-12-16-don-decisions-multi-agent.md:66`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L66)
 
 - The S2 key: accepted as unconfirmed, replacing the 2026-11-04 follow-up.
-  [`2026-12-16-don-decisions-multi-agent.md:109`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L109)
+  [`2026-12-16-don-decisions-multi-agent.md:113`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L113)
 
 - The approval itself, with a hash that Git can reproduce.
-  [`2026-12-16-don-decisions-multi-agent.md:126`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L126)
+  [`2026-12-16-don-decisions-multi-agent.md:135`](../../docs/governance/decisions/2026-12-16-don-decisions-multi-agent.md#L135)
 
 - The index record that cites it.
   [`index.yaml:245`](../index.yaml#L245)

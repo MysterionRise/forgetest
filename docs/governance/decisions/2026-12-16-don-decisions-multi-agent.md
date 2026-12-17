@@ -41,8 +41,10 @@ same session, shortly before the ruleset in decision 3 was created.
      - all seven required jobs have a fresh success on its current head. An
        old green run does not count.
    - Dependabot and outside pull requests go to the Don.
-   - This replaces item 3 of the 2026-11-04 record ("You review and merge")
-     and its limit of two open pull requests. Merges happen one at a time.
+   - This replaces item 3 of the 2026-11-04 record ("You review and merge").
+   - The approved plan also replaces the limit of two open pull requests in
+     item 1 of that record: merges happen one at a time. None of the quoted
+     statements mentions that limit.
    - It covers work under the approved plan, through pilot-r2 Stage A. The Don
      can withdraw it at any time.
    - Known weakness: author and reviewer are the same model family. The
@@ -65,7 +67,9 @@ same session, shortly before the ruleset in decision 3 was created.
    - GitHub does not let an account approve its own pull request, and `gh`
      acts as the Don's account. The approved plan therefore says: "Spec
      approval stays with the Don. It is given by the Don clicking **Merge** on
-     governance PRs [...]. The agent never merges that class."
+     governance PRs [...]. The agent never merges that class." Replacing
+     the approve click with a merge is the agent's proposal, approved with
+     the plan.
    - Interpretation: the Don merges every pull request that does any of
      these:
      - adds or changes an index approval or a decision record;
@@ -112,11 +116,16 @@ same session, shortly before the ruleset in decision 3 was created.
      applies if it is still live; what is its status? The options offered were
      "Revoked and confirmed", "Not sure" and "Still active".
    - Statement: "Proceed, not a risk, approved".
-   - Interpretation: the Don accepts the unconfirmed revocation. No incident
-     record is opened. This replaces the follow-up clause of the 2026-11-04
-     record and its promised addendum.
+   - The statement picks none of the three options and does not say whether
+     the key was revoked.
+   - Interpretation: the Don does not treat the key as a risk and directs work
+     to proceed. The agent therefore opens no incident record and does not
+     pursue the follow-up in the 2026-11-04 record.
+   - Open point for the Don: merging this record confirms that the 2026-11-04
+     follow-up clause and its promised addendum are closed. If that is not
+     intended, say so before merging.
    - No status check has been made since 2026-11-04T21:44:53Z. Deleting the
-     key in the OpenRouter dashboard would close the matter.
+     key in the OpenRouter dashboard would close the matter either way.
 
 Registration: the orchestrating agent records these decisions as an amendment
 to `forgetest-roadmap-2026-10`, with the deferred-work entries, by 2026-12-23.
@@ -144,7 +153,7 @@ to `forgetest-roadmap-2026-10`, with the deferred-work entries, by 2026-12-23.
 - Routing: the Don approved R4 routing, not the urgent security procedure.
   - Review then showed that the spec's reasoning overstated exposure. None of
     the five advisories is reachable in the compiled workspace; the spec's
-    change log gives the evidence.
+    change log gives the evidence for each.
   - The routing stands. The frozen paragraph is left as approved.
 
 ## Approved artifact
